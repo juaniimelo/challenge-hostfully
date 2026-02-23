@@ -36,7 +36,7 @@ yarn install
 yarn dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). The app runs with hot reload.
+Open [http://localhost:3005](http://localhost:3005). The app runs with hot reload.
 
 ### Step 3: Build for production
 
